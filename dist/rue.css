@@ -233,7 +233,7 @@ html[lang="ar"] .d-ouvert { font-size: 1.4cqw; line-height: 2.5; }
   .haut nav > a[href="#services"] { margin-inline-end: auto; }
   .haut nav > a[href="#work"], .haut nav > a[href="#offers"] { margin-inline-end: auto; }
   .etoiles g { display: none; }
-  .etoiles path { transform: translate(-48px, 205px); }
+  .etoiles path { transform: translate(-48px, 232px); }
   .titre { position: relative; inset-inline-start: 0; top: 0; width: auto; padding-inline: 22px; }
   .scene { margin-top: -190px; }
   .cafe-grille, .porte-grille { grid-template-columns: minmax(0, 1fr); }
