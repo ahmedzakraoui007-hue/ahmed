@@ -210,4 +210,96 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedzakraoui.com/ar/bootcamp/creation-site-wordpress-tunisie" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedzakraoui.com/bootcamp/creation-site-wordpress-tunisie" />
   </url>
+  <!-- journal -->
+  <url>
+    <loc>https://ahmedzakraoui.com/en/ecommerce-seo-audit</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedzakraoui.com/en/ecommerce-seo-audit" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ahmedzakraoui.com/audit-seo-ecommerce" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedzakraoui.com/en/ecommerce-seo-audit" />
+  </url>
+  <url>
+    <loc>https://ahmedzakraoui.com/en/blog</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedzakraoui.com/en/blog" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ahmedzakraoui.com/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedzakraoui.com/en/blog" />
+  </url>
+  <url>
+    <loc>https://ahmedzakraoui.com/en/blog/ecommerce-seo-audit-cost</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedzakraoui.com/en/blog/ecommerce-seo-audit-cost" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ahmedzakraoui.com/blog/prix-audit-seo-ecommerce" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedzakraoui.com/en/blog/ecommerce-seo-audit-cost" />
+  </url>
+  <url>
+    <loc>https://ahmedzakraoui.com/en/blog/product-pages-not-indexed</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedzakraoui.com/en/blog/product-pages-not-indexed" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ahmedzakraoui.com/blog/fiches-produits-non-indexees" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedzakraoui.com/en/blog/product-pages-not-indexed" />
+  </url>
+  <url>
+    <loc>https://ahmedzakraoui.com/en/blog/get-products-in-chatgpt</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedzakraoui.com/en/blog/get-products-in-chatgpt" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ahmedzakraoui.com/blog/produits-visibles-chatgpt" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedzakraoui.com/en/blog/get-products-in-chatgpt" />
+  </url>
+  <url>
+    <loc>https://ahmedzakraoui.com/en/blog/shopify-duplicate-product-urls</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedzakraoui.com/en/blog/hire-remote-seo-freelancer</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmedzakraoui.com/audit-seo-ecommerce</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedzakraoui.com/en/ecommerce-seo-audit" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ahmedzakraoui.com/audit-seo-ecommerce" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedzakraoui.com/en/ecommerce-seo-audit" />
+  </url>
+  <url>
+    <loc>https://ahmedzakraoui.com/blog</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedzakraoui.com/en/blog" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ahmedzakraoui.com/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedzakraoui.com/en/blog" />
+  </url>
+  <url>
+    <loc>https://ahmedzakraoui.com/blog/prix-audit-seo-ecommerce</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedzakraoui.com/en/blog/ecommerce-seo-audit-cost" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ahmedzakraoui.com/blog/prix-audit-seo-ecommerce" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedzakraoui.com/en/blog/ecommerce-seo-audit-cost" />
+  </url>
+  <url>
+    <loc>https://ahmedzakraoui.com/blog/fiches-produits-non-indexees</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedzakraoui.com/en/blog/product-pages-not-indexed" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ahmedzakraoui.com/blog/fiches-produits-non-indexees" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedzakraoui.com/en/blog/product-pages-not-indexed" />
+  </url>
+  <url>
+    <loc>https://ahmedzakraoui.com/blog/produits-visibles-chatgpt</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedzakraoui.com/en/blog/get-products-in-chatgpt" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ahmedzakraoui.com/blog/produits-visibles-chatgpt" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmedzakraoui.com/en/blog/get-products-in-chatgpt" />
+  </url>
+  <!-- /journal -->
 </urlset>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fiches produits non indexées par Google : trouver la cause</title>
+  <meta name="description" content="Ce que veulent dire « Explorée, actuellement non indexée » et les autres messages de la Search Console pour une boutique, et ceux que vous pouvez ignorer.">
+  <meta name="author" content="Ahmed Zakraoui">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#ffd66b">
+  <link rel="canonical" href="https://ahmedzakraoui.com/blog/fiches-produits-non-indexees">
+  <link rel="alternate" hreflang="en" href="https://ahmedzakraoui.com/en/blog/product-pages-not-indexed">
+  <link rel="alternate" hreflang="fr" href="https://ahmedzakraoui.com/blog/fiches-produits-non-indexees">
+  <link rel="alternate" hreflang="x-default" href="https://ahmedzakraoui.com/en/blog/product-pages-not-indexed">
+  <link rel="alternate" type="application/rss+xml" title="Le journal de la rue" href="/blog/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Ahmed Zakraoui">
+  <meta property="og:title" content="Fiches produits non indexées par Google : trouver la cause">
+  <meta property="og:description" content="Ce que veulent dire « Explorée, actuellement non indexée » et les autres messages de la Search Console pour une boutique, et ceux que vous pouvez ignorer.">
+  <meta property="og:url" content="https://ahmedzakraoui.com/blog/fiches-produits-non-indexees">
+  <meta property="og:image" content="https://ahmedzakraoui.com/assets/rue/og-indexed-fr.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/rue/icone.svg">
+  <link rel="preload" href="/assets/polices/londrina-solid-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/polices/atkinson-hyperlegible-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/rue-pages.css?v=2">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://ahmedzakraoui.com/blog/fiches-produits-non-indexees#article","headline":"Pourquoi Google n'indexe pas vos fiches produits","description":"Ce que veulent dire « Explorée, actuellement non indexée » et les autres messages de la Search Console pour une boutique, et ceux que vous pouvez ignorer.","image":["https://ahmedzakraoui.com/assets/rue/og-indexed-fr.jpg"],"datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"fr","mainEntityOfPage":"https://ahmedzakraoui.com/blog/fiches-produits-non-indexees","author":{"@type":"Person","@id":"https://ahmedzakraoui.com/#person","name":"Ahmed Zakraoui","url":"https://ahmedzakraoui.com/en/","image":"https://ahmedzakraoui.com/assets/ahmed-hero.jpg","jobTitle":"E-commerce and SEO specialist","sameAs":["https://www.linkedin.com/in/ahmedzakrawi/"]},"publisher":{"@id":"https://ahmedzakraoui.com/#person"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://ahmedzakraoui.com/"},{"@type":"ListItem","position":2,"name":"Articles","item":"https://ahmedzakraoui.com/blog"},{"@type":"ListItem","position":3,"name":"Pourquoi Google n'indexe pas vos fiches produits","item":"https://ahmedzakraoui.com/blog/fiches-produits-non-indexees"}]}]}</script>
+</head>
+<body class="journal page-article">
+  <header class="site-header"><a class="plaque" href="/"><span lang="ar" dir="rtl">أحمد زكراوي</span><span lang="fr" dir="ltr">Ahmed Zakraoui</span></a>
+    <nav class="nav" aria-label="Navigation principale"><a href="/">Accueil</a><a href="/#work">Les boutiques</a><a href="/blog">Articles</a><a href="/audit-seo-ecommerce">Audit SEO</a><span class="language-switch"><a class="is-active" lang="fr" hreflang="fr" href="/blog/fiches-produits-non-indexees">FR</a><a class="" lang="en" hreflang="en" href="/en/blog/product-pages-not-indexed">EN</a></span></nav>
+  </header>
+  <main>
+    <section class="tete" style="--fond:#ffd66b"><div class="tete-grille"><div class="tete-texte"><p class="fil"><a href="/blog">Articles</a></p><h1>Pourquoi Google n&#x27;indexe pas vos fiches produits</h1><p class="signature"><img src="/assets/ahmed-profile.webp" width="48" height="48" alt=""><span>Par <a href="/#offers" rel="author">Ahmed Zakraoui</a><br><time datetime="2026-12-26">26 décembre 2026</time>, 3 min de lecture</span></p></div><img class="tete-dessin" src="/assets/rue/art-indexed-fr.webp" width="1056" height="608" alt="" fetchpriority="high"></div></section>
+    <div class="lecture">
+      <nav class="sommaire" aria-label="Dans cet article"><p>Dans cet article</p><ul><li><a href="#etape-1-verifiez-dix-produits-qui-comptent">Étape 1 : vérifiez dix produits qui comptent</a></li><li><a href="#etape-2-lisez-la-raison">Étape 2 : lisez la raison</a></li><li><a href="#etape-3-corrigez-les-causes-habituelles">Étape 3 : corrigez les causes habituelles</a></li><li><a href="#etape-4-redemandez-une-fois">Étape 4 : redemandez, une fois</a></li><li><a href="#le-chiffre-a-suivre">Le chiffre à suivre</a></li></ul></nav>
+      <article class="texte">
+        <div class="bref"><p class="bref-t">La réponse courte</p><p>Toutes les pages d&#x27;une boutique n&#x27;ont pas à être dans Google. Vérifiez d&#x27;abord que les produits importants manquent vraiment, puis lisez la raison exacte dans la Search Console. Les causes habituelles sont les adresses en double, les textes copiés et les produits sans lien.</p></div>
+        <p>Vous ouvrez la Search Console, onglet Pages, et vous voyez des centaines d'adresses « non indexées ». Ça fait peur. Souvent, ce n'est pas grave.</p>
+<p><a href="https://support.google.com/webmasters/answer/7440203?hl=fr" rel="noopener">L'aide de Google</a> le dit clairement : il ne faut pas s'attendre à voir toutes ses adresses indexées, seulement les pages principales. Une boutique crée beaucoup d'adresses qui n'ont rien à faire dans les résultats : filtres, tris, panier, le même produit par trois chemins.</p>
+<p>La bonne question est donc plus petite : <strong>est-ce que les produits que vous voulez vendre manquent ?</strong></p>
+<h2 id="etape-1-verifiez-dix-produits-qui-comptent">Étape 1 : vérifiez dix produits qui comptent</h2>
+<p>Prenez vos dix meilleurs produits. Collez chaque adresse dans l'outil d'inspection d'URL de la Search Console. Il vous dit si la page est sur Google, et quelle adresse Google a retenue.</p>
+<p>Si les dix sont là, votre problème n'est peut-être que du bruit. Si plusieurs manquent, notez la raison affichée.</p>
+<h2 id="etape-2-lisez-la-raison">Étape 2 : lisez la raison</h2>
+<div class="tableau" tabindex="0" role="region" aria-label="Pourquoi Google n&#x27;indexe pas vos fiches produits"><table>
+<thead>
+<tr>
+<th>Message</th>
+<th>Ce que ça veut dire</th>
+<th>Quoi faire</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Explorée, actuellement non indexée</td>
+<td>Google a lu la page et ne l'a pas gardée. Il dit que c'est courant</td>
+<td>Sur une page importante, cherchez un texte copié, une page presque identique, peu de liens internes</td>
+</tr>
+<tr>
+<td>Détectée, actuellement non indexée</td>
+<td>Google connaît l'adresse mais n'est pas encore passé</td>
+<td>Faites un lien depuis une page forte, réduisez les adresses inutiles</td>
+</tr>
+<tr>
+<td>Page en double sans URL canonique sélectionnée par l'utilisateur</td>
+<td>Google a trouvé une copie et choisi l'autre page</td>
+<td>Déclarez la bonne adresse principale, ou rendez la page vraiment différente</td>
+</tr>
+<tr>
+<td>Autre page avec balise canonique correcte</td>
+<td>La page renvoie vers sa version principale</td>
+<td>Rien. C'est normal</td>
+</tr>
+<tr>
+<td>Soft 404</td>
+<td>La page dit « rien ici » mais répond comme une page normale</td>
+<td>Renvoyez une vraie erreur 404, ou remettez du contenu utile</td>
+</tr>
+</tbody>
+</table></div>
+
+        <h2 id="etape-3-corrigez-les-causes-habituelles">Étape 3 : corrigez les causes habituelles</h2>
+<h3 id="le-texte-du-fournisseur">Le texte du fournisseur</h3>
+<p>Si quarante boutiques vendent le même article avec le même texte, Google a peu de raisons de garder la quarantième copie. Réécrivez d'abord vos meilleures ventes. Dites pour qui c'est fait, quelle taille prendre, ce que le produit fait moins bien. Les questions de vos clients sont la meilleure source.</p>
+<h3 id="un-produit-plusieurs-adresses">Un produit, plusieurs adresses</h3>
+<p>Les couleurs, les tailles, les paramètres de suivi et les chemins de catégorie créent parfois plusieurs adresses pour un seul produit. Choisissez l'adresse principale, déclarez-la en canonique, et utilisez la même dans vos menus et vos listes de produits.</p>
+<h3 id="les-produits-sans-lien">Les produits sans lien</h3>
+<p>Un produit qui n'existe que dans le sitemap a l'air sans importance. Rangez-le dans une catégorie, liez-le depuis des produits proches, citez-le dans un guide. Si un visiteur ne peut pas l'atteindre en cliquant, commencez par là.</p>
+<h3 id="les-produits-epuises">Les produits épuisés</h3>
+<p>Le produit revient ? Gardez la page, dites quand, proposez un équivalent. Il ne revient pas ? Redirigez vers le remplaçant le plus proche. S'il n'y en a pas, laissez la page renvoyer une erreur 404.</p>
+<h3 id="un-reglage-oublie">Un réglage oublié</h3>
+<p>Vérifiez que la page n'est pas bloquée par <code>noindex</code> ou par le fichier robots.txt. Cela arrive après une refonte, quand un réglage de test part en ligne avec le site.</p>
+<h2 id="etape-4-redemandez-une-fois">Étape 4 : redemandez, une fois</h2>
+<p>Après un vrai changement, utilisez « Demander une indexation » sur les pages importantes. Le demander dix fois pour une page qui n'a pas changé ne sert à rien. Ensuite, attendez. Cela prend des jours ou des semaines, et personne ne peut vous promettre une date.</p>
+<h2 id="le-chiffre-a-suivre">Le chiffre à suivre</h2>
+<p>Oubliez le total des pages non indexées. Gardez une liste des produits et des catégories qui rapportent, et vérifiez que chacun est indexé à la bonne adresse. C'est ce nombre-là qui doit monter.</p>
+        <aside class="encart"><p class="encart-t">Vous voulez un regard sur votre boutique ?</p><p>Envoyez-moi son adresse. Je vous réponds avec trois choses que je corrigerais en premier, gratuitement.</p><a class="button primary" href="/audit-seo-ecommerce#start">Recevoir mes trois corrections</a></aside>
+        <div class="auteur"><img src="/assets/ahmed-profile.webp" width="88" height="88" alt="Ahmed Zakraoui" loading="lazy"><p><strong>Ahmed Zakraoui</strong><br>Je crée des boutiques en ligne et je travaille leur référencement. J&#x27;enseigne aussi le marketing digital chez GoMyCode. Je vis à Tunis et je travaille à distance.</p></div>
+      </article>
+    </div>
+    <section class="suite"><div><h2>À lire ensuite</h2><div class="unes"><article class="une"><div class="une-dessin" style="--fond:#f7b6cc"><img src="/assets/rue/art-chatgpt.webp" width="1056" height="608" alt="" loading="lazy"></div><h3><a href="/blog/produits-visibles-chatgpt">Comment faire apparaître vos produits dans ChatGPT</a></h3><p>Ce qu&#x27;OpenAI dit du choix des produits et des boutiques dans ChatGPT, ce qui est déjà fait pour Shopify, et ce que les autres peuvent faire cette semaine.</p></article><article class="une"><div class="une-dessin" style="--fond:#8fd3ee"><img src="/assets/rue/art-cost-fr.webp" width="1056" height="608" alt="" loading="lazy"></div><h3><a href="/blog/prix-audit-seo-ecommerce">Combien coûte un audit SEO pour une boutique en ligne ?</a></h3><p>Ce que paient vraiment les petites boutiques pour un audit SEO, pourquoi les devis vont de 500 à 10 000 €, et ce que chaque budget doit contenir.</p></article></div></div></section>
+  </main>
+  <footer class="pied"><span>Ahmed Zakraoui, Tunis. Je travaille à distance avec des boutiques en ligne.</span> <a href="/#contact">Contact</a> <a href="/blog">Articles</a> <a href="/audit-seo-ecommerce">Audit SEO</a> <a href="https://www.linkedin.com/in/ahmedzakrawi/">LinkedIn</a></footer>
+</body>
+</html>
