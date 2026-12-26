@@ -232,6 +232,8 @@ html[lang="ar"] .d-ouvert { font-size: 1.4cqw; line-height: 2.5; }
   .haut::after { content: ""; order: 3; flex-basis: 100%; }
   .haut nav > a[href="#services"] { margin-inline-end: auto; }
   .haut nav > a[href="#work"], .haut nav > a[href="#offers"] { margin-inline-end: auto; }
+  .etoiles g { display: none; }
+  .etoiles path { transform: translate(-48px, 205px); }
   .titre { position: relative; inset-inline-start: 0; top: 0; width: auto; padding-inline: 22px; }
   .scene { margin-top: -190px; }
   .cafe-grille, .porte-grille { grid-template-columns: minmax(0, 1fr); }
@@ -242,6 +244,14 @@ html[lang="ar"] .d-ouvert { font-size: 1.4cqw; line-height: 2.5; }
   .carte.large > img { width: 100%; flex: none; }
   .chat { width: 150px; margin: 8px 0 -60px; margin-inline-start: 24px; }
   .porte .bloc { padding-bottom: 80px; }
+}
+@media (max-width: 384px) {
+  .haut { padding-inline: 14px; column-gap: 7px; }
+  .plaque { font-size: 14px; padding: 5px 9px; }
+  .plaque [lang="ar"] { font-size: 17px; }
+  .haut .langues { gap: 5px; font-size: 16px; }
+  .interrupteur { width: 44px; height: 44px; }
+  .haut nav > a { font-size: 14.5px; }
 }
 @media (max-width: 560px) {
   .chaussee .bloc { justify-content: space-between; }
