@@ -1,3 +1,22 @@
+/* Polices hébergées sur le site (licence OFL) */
+@font-face { font-family: "Londrina Solid"; font-weight: 400; font-display: swap; src: url(/assets/polices/londrina-solid-400-latin.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212; }
+@font-face { font-family: "Londrina Solid"; font-weight: 900; font-display: swap; src: url(/assets/polices/londrina-solid-900-latin.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212; }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 400; font-display: swap; src: url(/assets/polices/atkinson-hyperlegible-400-latin.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212; }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; font-display: swap; src: url(/assets/polices/atkinson-hyperlegible-700-latin.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212; }
+@font-face { font-family: "Gochi Hand"; font-weight: 400; font-display: swap; src: url(/assets/polices/gochi-hand-400-latin.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212; }
+@font-face { font-family: "Lalezar"; font-weight: 400; font-display: swap; src: url(/assets/polices/lalezar-400-latin.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212; }
+@font-face { font-family: "Lalezar"; font-weight: 400; font-display: swap; src: url(/assets/polices/lalezar-400-arabic.woff2) format("woff2"); unicode-range: U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC; }
+@font-face { font-family: "Tajawal"; font-weight: 400; font-display: swap; src: url(/assets/polices/tajawal-400-latin.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212; }
+@font-face { font-family: "Tajawal"; font-weight: 400; font-display: swap; src: url(/assets/polices/tajawal-400-arabic.woff2) format("woff2"); unicode-range: U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC; }
+@font-face { font-family: "Tajawal"; font-weight: 700; font-display: swap; src: url(/assets/polices/tajawal-700-latin.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212; }
+@font-face { font-family: "Tajawal"; font-weight: 700; font-display: swap; src: url(/assets/polices/tajawal-700-arabic.woff2) format("woff2"); unicode-range: U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC; }
+@font-face { font-family: "Lemonada"; font-weight: 400; font-display: swap; src: url(/assets/polices/lemonada-400-latin.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212; }
+@font-face { font-family: "Lemonada"; font-weight: 400; font-display: swap; src: url(/assets/polices/lemonada-400-arabic.woff2) format("woff2"); unicode-range: U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC; }
+@font-face { font-family: "Chango"; font-weight: 400; font-display: swap; src: url(/assets/polices/chango.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212; }
+@font-face { font-family: "Bungee"; font-weight: 400; font-display: swap; src: url(/assets/polices/bungee.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212; }
+@font-face { font-family: "Oleo Script"; font-weight: 400; font-display: swap; src: url(/assets/polices/oleo-script.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212; }
+@font-face { font-family: "Rubik Mono One"; font-weight: 400; font-display: swap; src: url(/assets/polices/rubik-mono-one.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212; }
+
 /* La rue : page d'accueil d'ahmedzakraoui.com */
 :root {
   --encre: #1c1d33;
@@ -15,6 +34,8 @@
   --courant: "Atkinson Hyperlegible", Verdana, sans-serif;
   --mainlevee: "Gochi Hand", cursive;
   --sens: 1;
+  --lune: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M10 2a10 10 0 1 0 12 13A9 9 0 0 1 10 2z'/%3E%3C/svg%3E");
+  --rond: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='5.5'/%3E%3Cpath d='M12 1v4M12 19v4M1 12h4M19 12h4M4 4l3 3M17 17l3 3M20 4l-3 3M7 17l-3 3' stroke='%23000' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E");
 }
 html[lang="ar"] {
   --titres: Lalezar, Tahoma, sans-serif;
@@ -27,7 +48,7 @@ html.nuit { --ciel: #141b45; --texte-rue: #fff; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--bitume); color: var(--encre); font: 400 18px/1.5 var(--courant); overflow-x: hidden; }
+body { position: relative; margin: 0; background: var(--bitume); color: var(--encre); font: 400 18px/1.5 var(--courant); overflow-x: hidden; }
 img, svg { display: block; max-width: 100%; }
 img { height: auto; }
 h1, h2, h3, p, ul, figure { margin: 0; }
@@ -43,6 +64,7 @@ html[lang="ar"] .main { font-size: 18px; line-height: 1.7; }
 .saut:focus { top: 12px; }
 
 /* ---- la rue ---- */
+.haut { color: var(--texte-rue); transition: background-color .6s, color .6s; }
 .rue { position: relative; background: var(--ciel); color: var(--texte-rue); transition: background-color .6s, color .6s; }
 .haut { position: absolute; inset: 0 0 auto; z-index: 3; padding: 20px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 26px; }
 .haut nav { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 24px; font-weight: 700; }
@@ -63,6 +85,9 @@ html[lang="ar"] .main { font-size: 18px; line-height: 1.7; }
 .titre h1 { font-size: clamp(52px, 5.75vw, 116px); line-height: .96; }
 html[lang="ar"] .titre h1 { font-size: clamp(48px, 5.3vw, 108px); line-height: 1.12; }
 .titre p { font-size: clamp(18px, 1.46vw, 27px); line-height: 1.35; max-width: 30em; }
+
+.glisser { display: none; align-items: center; gap: 10px; }
+.glisser svg { transform: scaleX(var(--sens)); }
 
 .scene { overflow-x: auto; overflow-y: hidden; }
 .decor { position: relative; width: 100%; min-width: 1120px; aspect-ratio: 1440 / 930; container-type: inline-size; overflow: hidden; }
@@ -184,6 +209,10 @@ html[lang="ar"] .d-ouvert { font-size: 1.4cqw; line-height: 2.5; }
 .bande { flex: 1; min-width: 40px; height: 7px; background: repeating-linear-gradient(90deg, #fff 0 56px, transparent 56px 120px); }
 .chaussee img { width: 150px; transform: scaleX(var(--sens)); }
 
+@media (max-width: 1119px) {
+  .titre .glisser { display: flex; font-size: 24px; }
+  html[lang="ar"] .titre .glisser { font-size: 17px; }
+}
 @media (max-width: 1100px) {
   .plan { grid-template-columns: 1fr; }
   .dessin { order: -1; margin-bottom: 28px; }
@@ -192,7 +221,17 @@ html[lang="ar"] .d-ouvert { font-size: 1.4cqw; line-height: 2.5; }
 }
 @media (max-width: 900px) {
   .bloc { padding: 80px 22px; }
-  .haut { position: relative; padding: 18px 22px 22px; }
+  .haut { position: relative; background: var(--ciel); padding: 16px 20px 18px; flex-wrap: wrap; gap: 8px 10px; }
+  .haut nav { display: contents; }
+  .haut nav > a { order: 4; font-size: 16px; }
+  .plaque { margin-inline-end: auto; font-size: 16px; padding: 6px 12px; }
+  .langues { order: 1; gap: 8px; }
+  .interrupteur { order: 2; width: 46px; height: 46px; padding: 0; font-size: 0; display: grid; place-items: center; }
+  .interrupteur::before { content: ""; width: 24px; height: 24px; background: var(--encre); -webkit-mask: var(--lune) center / contain no-repeat; mask: var(--lune) center / contain no-repeat; }
+  .nuit .interrupteur::before { -webkit-mask-image: var(--rond); mask-image: var(--rond); }
+  .haut::after { content: ""; order: 3; flex-basis: 100%; }
+  .haut nav > a[href="#services"] { margin-inline-end: auto; }
+  .haut nav > a[href="#work"], .haut nav > a[href="#offers"] { margin-inline-end: auto; }
   .titre { position: relative; inset-inline-start: 0; top: 0; width: auto; padding-inline: 22px; }
   .scene { margin-top: -190px; }
   .cafe-grille, .porte-grille { grid-template-columns: minmax(0, 1fr); }
