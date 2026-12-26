@@ -1,52 +1,39 @@
 <!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Message envoyé | Ahmed Zakraoui</title>
-    <meta
-      name="description"
-      content="Merci d'avoir contacté Ahmed Zakraoui pour une stratégie marketing IA, l'automatisation, les systèmes de contenu, la production vidéo UGC, la formation d'équipe ou WordPress."
-    />
-    <meta name="robots" content="noindex, follow" />
-    <meta name="theme-color" content="#080806" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700;800&family=Tajawal:wght@400;500;700;800;900&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="/styles.css" />
-  </head>
-  <body class="thanks-body" data-page="thanks" data-default-lang="fr">
-    <header class="site-header thanks-header">
-      <a class="brand" href="/" aria-label="Accueil Ahmed Zakraoui">
-        <span class="brand-mark">AZ</span>
-        <span class="brand-copy">
-          <strong>Ahmed Zakraoui</strong>
-          <small>Systèmes marketing IA</small>
-        </span>
-      </a>
-      <div class="language-switch header-language" role="group" aria-label="Sélecteur de langue">
-        <a class="language-option is-active" href="/merci" data-lang="fr" hreflang="fr" aria-current="true">FR</a>
-        <a class="language-option" href="/merci?lang=en" data-lang="en" hreflang="en">EN</a>
-        <a class="language-option" href="/merci?lang=ar" data-lang="ar" hreflang="ar">AR</a>
-      </div>
-    </header>
-
-    <main class="thanks-main section-shell">
-      <section class="thanks-panel">
-        <p class="eyebrow">Message envoyé</p>
-        <h1>Merci. Je le lirai très bientôt.</h1>
-        <p>
-          Votre demande de projet est bien partie. Pour une urgence, vous pouvez aussi me contacter directement sur WhatsApp.
-        </p>
-        <div class="thanks-actions">
-          <a class="button primary" href="/">Retour au site</a>
-          <a class="button secondary" href="https://wa.me/21654302654" target="_blank" rel="noreferrer">WhatsApp</a>
-        </div>
-      </section>
-    </main>
-    <script src="/script.js"></script>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Message envoyé | Ahmed Zakraoui</title>
+  <meta name="description" content="Votre message est bien parti. Ahmed Zakraoui répond sous 24 heures ouvrées.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#8fd3ee">
+  <link rel="icon" type="image/svg+xml" href="/assets/rue/icone.svg">
+  <link rel="stylesheet" href="/rue-pages.css">
+</head>
+<body class="petite-page">
+  <header class="site-header"><a class="plaque" href="/"><span lang="ar" dir="rtl">أحمد زكراوي</span><span lang="fr" dir="ltr">Ahmed Zakraoui</span></a></header>
+  <main>
+    <h1 id="titre">Merci, j'ai entendu la sonnette.</h1>
+    <p id="texte">Votre message est en route et je réponds sous 24 heures ouvrées. Si c'est urgent, écrivez-moi sur WhatsApp.</p>
+    <div class="actions"><a class="button primary" id="retour" href="/">Retour dans la rue</a><a class="button secondary" href="https://wa.me/21654302654">WhatsApp</a></div>
+  </main>
+  <div class="trottoir" aria-hidden="true"><img src="/assets/rue/chat.webp" width="448" height="336" alt=""><img src="/assets/rue/taxi.webp" width="412" height="184" alt=""></div>
+  <script>
+    (function () {
+      var textes = {"en": ["Message sent | Ahmed Zakraoui", "Thank you. I heard the bell.", "Your message is on its way, and I reply within 24 business hours. If it's urgent, write to me on WhatsApp.", "Back to the street"], "ar": ["تم إرسال الرسالة | أحمد زكراوي", "شكرا، سمعت الجرس.", "رسالتك في الطريق، وسأرد خلال 24 ساعة عمل. إذا كان الأمر عاجلا، راسلني على WhatsApp.", "العودة إلى الشارع"]};
+      var langue = new URLSearchParams(location.search).get("lang");
+      var t = Object.prototype.hasOwnProperty.call(textes, langue) && textes[langue];
+      if (!t) return;
+      document.documentElement.lang = langue;
+      document.documentElement.dir = langue === "ar" ? "rtl" : "ltr";
+      document.title = t[0];
+      document.getElementById("titre").textContent = t[1];
+      document.getElementById("texte").textContent = t[2];
+      var retour = document.getElementById("retour");
+      retour.textContent = t[3];
+      retour.href = "/" + langue + "/";
+      document.querySelector(".plaque").href = "/" + langue + "/";
+    })();
+  </script>
+</body>
 </html>
