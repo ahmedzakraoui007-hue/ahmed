@@ -57,7 +57,7 @@ h2 { font-size: clamp(46px, 5.6vw, 80px); line-height: .98; }
 html[lang="ar"] :is(h1, h2) { line-height: 1.15; }
 a { color: inherit; }
 :focus-visible { outline: 4px solid #e0287d; outline-offset: 3px; }
-.bloc { max-width: 1360px; margin: 0 auto; padding: 100px 40px; }
+.bloc { max-width: 1360px; margin: 0 auto; padding: 84px 40px; }
 .main { font-family: var(--mainlevee); font-size: 25px; line-height: 1.25; }
 html[lang="ar"] .main { font-size: 18px; line-height: 1.7; }
 .saut { position: absolute; inset-inline-start: 12px; top: -80px; z-index: 9; background: #fff; padding: 12px 18px; border: 3px solid var(--encre); }
@@ -84,7 +84,7 @@ html[lang="ar"] .main { font-size: 18px; line-height: 1.7; }
 .titre { position: absolute; z-index: 2; inset-inline-start: 40px; top: clamp(96px, 7.6vw, 140px); width: 51%; display: grid; gap: 12px; }
 .titre h1 { font-size: clamp(52px, 5.75vw, 116px); line-height: .96; }
 html[lang="ar"] .titre h1 { font-size: clamp(48px, 5.3vw, 108px); line-height: 1.12; }
-.titre p { font-size: clamp(18px, 1.46vw, 27px); line-height: 1.35; max-width: 30em; }
+.titre p { text-wrap: balance; font-size: clamp(18px, 1.46vw, 27px); line-height: 1.35; max-width: 30em; }
 
 .glisser { display: none; align-items: center; gap: 10px; }
 .glisser svg { transform: scaleX(var(--sens)); }
@@ -108,12 +108,29 @@ html[lang="ar"] .titre h1 { font-size: clamp(48px, 5.3vw, 108px); line-height: 1
 @keyframes ouvre { from { transform: scaleY(1); } }
 .plaque-rue { position: absolute; inset-inline-start: 26.667%; top: 51.29%; background: var(--plaque); color: #fff; border: .14cqw solid #fff; outline: .14cqw solid var(--encre); padding: .21cqw .69cqw; font: 700 .97cqw/1.2 "Atkinson Hyperlegible", Verdana, sans-serif; }
 html[lang="ar"] .plaque-rue { left: auto; right: 26.667%; }
-.taxi { position: absolute; inset-inline-start: 46%; top: 89.892%; width: 11.667%; transform: scaleX(var(--sens)); animation: roule 19s linear infinite; }
-@keyframes roule { 0% { inset-inline-start: -18%; } 38%, 50% { inset-inline-start: 46%; } 100% { inset-inline-start: 104%; } }
+.taxi { position: absolute; inset-inline-start: 0; top: 89.892%; width: 11.667%; transform: translateX(calc(var(--sens) * 46cqw)) scaleX(var(--sens)); animation: roule 19s linear infinite; }
+@keyframes roule { 0% { transform: translateX(calc(var(--sens) * -60cqw)) scaleX(var(--sens)); } 38%, 50% { transform: translateX(calc(var(--sens) * 46cqw)) scaleX(var(--sens)); } 100% { transform: translateX(calc(var(--sens) * 104cqw)) scaleX(var(--sens)); } }
+.suite-rue, .etal-rue { display: none; }
+
+/* grand écran : toute la rue tient dans la fenêtre, et elle continue du côté du titre */
+@media (min-width: 901px) {
+  .rue { --h: min(64.583vw, max(100svh - 28px, 540px)); overflow: clip; }
+  .scene { overflow: visible; }
+  .decor { width: min(100%, max(100svh - 28px, 540px) * 1.54839); min-width: 0; margin-inline-start: auto; overflow: visible; }
+  .suite-rue { display: block; position: absolute; top: 0; inset-inline-end: calc(100% - 1px); width: 90.278%; max-width: none; height: 100%; transition: filter .6s; transform: scaleX(var(--sens)); }
+  .nuit .suite-rue { filter: brightness(.46) saturate(1.05) hue-rotate(-12deg); }
+  .etal-rue { display: block; position: absolute; inset-inline-start: -33.6%; width: 27.2%; top: 49%; height: 39.5%; text-decoration: none; }
+  .etal-rue span { position: absolute; inset-inline: 21.5%; top: 0; height: 13.6%; display: grid; place-items: center; font: 900 2.75cqw/1 "Londrina Solid", "Arial Narrow", sans-serif; color: #17593b; }
+  .nuit .etal-rue span { color: #c9f7d4; text-shadow: 0 0 14px currentColor, 0 0 3px currentColor; }
+  .titre { top: max(88px, var(--h) * .108); width: calc(100% - var(--h) * .7226 - 60px); gap: calc(var(--h) * .013); }
+  .titre h1 { font-size: min(var(--h) * .089, 5vw); }
+  html[lang="ar"] .titre h1 { font-size: min(var(--h) * .08, 4.6vw); }
+  .titre p { font-size: clamp(16px, var(--h) * .0235, 27px); }
+}
 
 /* ---- la boutique expliquée ---- */
 .metier { background: #fff; }
-.metier .bloc { padding-bottom: 130px; }
+.metier .bloc { padding-bottom: 104px; }
 .chapeau { margin: 14px 0 44px; font-size: 21px; line-height: 1.45; max-width: 34em; }
 .plan { display: grid; grid-template-columns: minmax(200px, 1fr) minmax(0, 800px) minmax(200px, 1fr); }
 .cote { position: relative; }
@@ -209,9 +226,15 @@ html[lang="ar"] .d-ouvert { font-size: 1.4cqw; line-height: 2.5; }
 .bande { flex: 1; min-width: 40px; height: 7px; background: repeating-linear-gradient(90deg, #fff 0 56px, transparent 56px 120px); }
 .chaussee img { width: 150px; transform: scaleX(var(--sens)); }
 
-@media (max-width: 1119px) {
+@media (max-width: 900px) {
   .titre .glisser { display: flex; font-size: 24px; }
   html[lang="ar"] .titre .glisser { font-size: 17px; }
+}
+@media (max-width: 1180px) {
+  .haut nav { column-gap: 18px; }
+  .interrupteur { width: 46px; height: 46px; padding: 0; font-size: 0; display: grid; place-items: center; }
+  .interrupteur::before { content: ""; width: 24px; height: 24px; background: var(--encre); -webkit-mask: var(--lune) center / contain no-repeat; mask: var(--lune) center / contain no-repeat; }
+  .nuit .interrupteur::before { -webkit-mask-image: var(--rond); mask-image: var(--rond); }
 }
 @media (max-width: 1100px) {
   .plan { grid-template-columns: 1fr; }
@@ -226,9 +249,7 @@ html[lang="ar"] .d-ouvert { font-size: 1.4cqw; line-height: 2.5; }
   .haut nav > a { order: 4; font-size: 16px; }
   .plaque { margin-inline-end: auto; font-size: 16px; padding: 6px 12px; }
   .langues { order: 1; gap: 8px; }
-  .interrupteur { order: 2; width: 46px; height: 46px; padding: 0; font-size: 0; display: grid; place-items: center; }
-  .interrupteur::before { content: ""; width: 24px; height: 24px; background: var(--encre); -webkit-mask: var(--lune) center / contain no-repeat; mask: var(--lune) center / contain no-repeat; }
-  .nuit .interrupteur::before { -webkit-mask-image: var(--rond); mask-image: var(--rond); }
+  .interrupteur { order: 2; }
   .haut::after { content: ""; order: 3; flex-basis: 100%; }
   .haut nav > a[href="#services"] { margin-inline-end: auto; }
   .haut nav > a[href="#work"], .haut nav > a[href="#offers"] { margin-inline-end: auto; }
